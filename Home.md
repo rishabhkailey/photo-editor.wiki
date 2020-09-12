@@ -6,4 +6,6 @@ Welcome to the photo-editor wiki!
  then add free drawing shapes and at last
  auto select feature
 
+* add check to skip setDisplayImageElement for performance
+
 ### done 
