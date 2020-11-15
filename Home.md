@@ -7,5 +7,6 @@ Welcome to the photo-editor wiki!
  auto select feature
 
 * add check to skip setDisplayImageElement for performance
+* full res selection mapping on componentwillunmount
 
 ### done 
